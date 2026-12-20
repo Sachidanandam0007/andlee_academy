@@ -1,0 +1,543 @@
+{
+  "settings": {
+    "name": "Anndlee Block Belt Academy",
+    "kb_name": "AnndLee Kick-Boxing Academy",
+    "phone": "+91 95002 08272",
+    "whatsapp": "919500208272",
+    "instagram": "https://www.instagram.com/anndleekickboxingacademy/",
+    "youtube": "https://www.youtube.com/@anndleekickboxingacademy8180",
+    "facebook": "",
+    "affiliations": "CDAKA, TNSKA, WAKO India, ISKA India, CODISTA, Tamil Nadu Taekwondo Association (TNTA)",
+    "about_text": "Founded by World Champion Master Anndlee Anand Kumar (3rd Dan Black Belt, over 15 years coaching experience), Anndlee Block Belt Academy unites structured discipline, competitive excellence and lifelong fitness for ages 4+ across NGGO Colony, Narasimhanaickenpalayam, Kavundampalayam and Sathyamangalam.",
+    "logo_main": "/assets/photos/anndlee-block-belt-logo.png",
+    "logo_kb": "/assets/photos/anndlee-kickboxing-logo.jpg",
+    "personal_photo": "/assets/photos/hero-kid-kick.webp"
+  },
+  "hero": {
+    "wing_badge": "AnndLee Kick-Boxing Wing · Affiliated Under Master Anndlee",
+    "sub": "Six martial arts and sports disciplines. One academy. One training community.",
+    "age_line": "Training for ages 4+ — children, teenagers, adults and seniors; boys, girls, women and men.",
+    "cta_text": "BOOK YOUR FREE TRIAL →",
+    "rating_value": "4.8",
+    "review_count": "190+",
+    "reviews_url": "https://www.google.com/maps/search/?api=1&query=Anndlee+Block+Belt+Academy+NGGO+Colony+Coimbatore",
+    "cards": [
+      {
+        "img": "/assets/photos/hero-kid-kick.webp",
+        "title": "AGES 4+ COACHING",
+        "tag": "DISCIPLINE"
+      },
+      {
+        "img": "/assets/photos/master-anndlee.webp",
+        "title": "MASTER ANNDLEE",
+        "tag": "HEAD COACH"
+      },
+      {
+        "img": "/assets/photos/hero-belt-grading.webp",
+        "title": "CHAMPIONSHIP TEAM",
+        "tag": "COIMBATORE"
+      }
+    ]
+  },
+  "achievements": {
+    "items": [
+      {
+        "val": "World Taekwondo",
+        "txt": "World Taekwondo Champions developed through Anndlee Block Belt Academy."
+      },
+      {
+        "val": "3 Bronze",
+        "txt": "Three bronze medalists at the World Hanmadang Taekwondo Championships."
+      },
+      {
+        "val": "20+",
+        "txt": "International Kickboxing Medalists representing Coimbatore & India abroad."
+      },
+      {
+        "val": "60+",
+        "txt": "National Kickboxing Medalists across sub-junior, junior & senior categories."
+      },
+      {
+        "val": "50+",
+        "txt": "National Taekwondo Medalists achieving podium finishes across India."
+      },
+      {
+        "val": "2 Medalists",
+        "txt": "Two International Silambam Medalists showcasing traditional Tamil martial arts."
+      },
+      {
+        "val": "8,000+",
+        "txt": "Students trained under Master Anndlee across academies, schools and camps."
+      },
+      {
+        "val": "10+ Black Belts",
+        "txt": "10+ Black Belt students forged and four coaches guiding daily training."
+      }
+    ]
+  },
+  "reels": {
+    "items": [
+      {
+        "title": "Kickboxing Ring & Pad Conditioning",
+        "sub": "NSN Palayam & NGGO Colony HQ",
+        "tag": "COIMBATORE · RING",
+        "src": "/assets/videos/reel-01-nsn-palayam-kickboxing.mp4"
+      },
+      {
+        "title": "ISKA & Championship Victory Squad",
+        "sub": "Kickboxing · Team India",
+        "tag": "ISKA · PODIUM",
+        "src": "/assets/videos/reel-02-iska-2026.mp4"
+      },
+      {
+        "title": "World Hanmadang Championship Journey",
+        "sub": "Taekwondo Excellence · Podium Form",
+        "tag": "WORLD STAGE",
+        "src": "/assets/videos/reel-03-world-hanmadang.mp4"
+      },
+      {
+        "title": "Korea Martial Arts & Global Exposure",
+        "sub": "International Taekwondo Experience",
+        "tag": "INTERNATIONAL",
+        "src": "/assets/videos/reel-04-korea-welcome.mp4"
+      },
+      {
+        "title": "Six Sports · Ages 4+ Academy",
+        "sub": "Coimbatore Black Belt Community",
+        "tag": "UNIFIED ACADEMY",
+        "src": "/assets/videos/reel-05-academy-promo.mp4"
+      }
+    ]
+  },
+  "cards": {
+    "items": [
+      {
+        "title": "Championships",
+        "sub": "World, National & State Podiums",
+        "img": "/assets/photos/anndlee-iska-championship-team.webp"
+      },
+      {
+        "title": "Kickboxing Wing",
+        "sub": "Ring IQ · Heavy Bags · Pads",
+        "img": "/assets/photos/anndlee-team-india-gate.webp"
+      },
+      {
+        "title": "Ages 4+ Foundations",
+        "sub": "Confidence, Focus & Flexibility",
+        "img": "/assets/photos/hero-kid-kick.webp"
+      },
+      {
+        "title": "Belt Grading Ceremonies",
+        "sub": "Recognised Quarterly Milestones",
+        "img": "/assets/photos/hero-belt-grading.webp"
+      },
+      {
+        "title": "Gymnastics & Agilities",
+        "sub": "Flow for Dancers & Athletes",
+        "img": "/assets/photos/anndlee-taekwondo-championship.webp"
+      }
+    ]
+  },
+  "programmes": {
+    "items": [
+      {
+        "id": "kickboxing",
+        "num": "01",
+        "title": "KICKBOXING",
+        "subtitle": "Striking · Ring Conditioning",
+        "tamil": "",
+        "img": "/assets/photos/anndlee-iska-championship-team.webp",
+        "isKB": true,
+        "intro": "A dynamic combat sport combining crisp punches, powerful kicks, fitness and practical fighting skills.",
+        "training": "Focus mitts, heavy bag intervals, defensive slips/blocks, kick-punch combinations and supervised sparring.",
+        "benefits": "Explosive cardio fitness, weight management, sharpened reflexes, confidence and ring readiness.",
+        "events": "CDAKA, TNSKA, WAKO India & ISKA India district, state, national and international championships."
+      },
+      {
+        "id": "taekwondo",
+        "num": "02",
+        "title": "TAEKWONDO",
+        "subtitle": "Dynamic Kicks · Discipline",
+        "tamil": "",
+        "img": "/assets/photos/anndlee-taekwondo-championship.webp",
+        "isKB": false,
+        "intro": "A Korean martial art focused on dynamic high kicks, technical skills, discipline and respectful focus.",
+        "training": "Paddle and target kicking, poomsae forms, kyorgi sparring footwork, agility ladders and Hanmadang skills.",
+        "benefits": "Flexibility, posture balance, mental focus, structured belt progression and sports certificates.",
+        "events": "Tamil Nadu Taekwondo Association (TNTA), state, national & World Hanmadang Championships."
+      },
+      {
+        "id": "kungfu",
+        "num": "03",
+        "title": "KUNG FU",
+        "subtitle": "Traditional Forms · Self-Defence",
+        "tamil": "",
+        "img": "/assets/photos/master-anndlee.webp",
+        "isKB": false,
+        "intro": "A traditional Chinese martial art uniting rooted power, techniques, classical forms and self-defence.",
+        "training": "Foundational forms, hand-eye trapping drills, low-stance conditioning and practical defence scenarios.",
+        "benefits": "Core stability, calm awareness, full-body coordination and lifelong discipline for ages 4+.",
+        "events": "Invitational traditional martial arts demonstrations, forms competitions and belt gradings."
+      },
+      {
+        "id": "boxing",
+        "num": "04",
+        "title": "BOXING",
+        "subtitle": "Footwork · Guard & Power",
+        "tamil": "",
+        "img": "/assets/photos/anndlee-team-india-gate.webp",
+        "isKB": false,
+        "intro": "Develop clean punching techniques, defensive head movement, sharp footwork and athletic fitness.",
+        "training": "Shadowboxing, double-end & heavy bag rounds, defensive parries and supervised technical ring craft.",
+        "benefits": "Upper-body stamina, timing, composure under pressure and elite aerobic endurance.",
+        "events": "District, state and national amateur boxing & combat sports tournaments."
+      },
+      {
+        "id": "gymnastics",
+        "num": "05",
+        "title": "GYMNASTICS",
+        "subtitle": "Control · Flexibility · Balance",
+        "tamil": "",
+        "img": "/assets/photos/hero-kid-kick.webp",
+        "isKB": false,
+        "intro": "Build physical control through movement, flexibility, strength and balance — including coaching tailored for dancers & athletes.",
+        "training": "Splits, backbends, handstands, cartwheels, round-offs and crash-mat tumbling progressions.",
+        "benefits": "Injury prevention, effortless agility, dance & sports performance boost and body awareness from age 4+.",
+        "events": "Inter-academy gymnastic showcases and multi-sport agility assessments."
+      },
+      {
+        "id": "silambam",
+        "num": "06",
+        "title": "SILAMBAM - தமிழ் சிலம்பம்",
+        "subtitle": "Tamil Staff Art",
+        "tamil": "தமிழ் மண்ணின் போர்க்கலை; அனைவருக்குமான தற்காப்புக் கலை.",
+        "img": "/assets/photos/hero-belt-grading.webp",
+        "isKB": false,
+        "intro": "A traditional Tamil martial art based on flowing bamboo staff techniques, coordinated footwork and weapon defence.",
+        "training": "Kambu (bamboo staff) rotations, defensive blocks, footwork patterns and paired staff exchanges.",
+        "benefits": "Wrist speed, ambidextrous coordination, cultural pride and full-arm conditioning.",
+        "events": "National & International Silambam Championships, CODISTA and cultural showcases."
+      }
+    ]
+  },
+  "levels": {
+    "items": [
+      {
+        "lvl": "LEVEL 01 – BEGINNER",
+        "desc": "Introduction to basic discipline, conditioning, warm-up routines and foundational stances without pressure."
+      },
+      {
+        "lvl": "LEVEL 02 – FOUNDATION",
+        "desc": "Mastery of clean punches, blocks, balanced kicking mechanics, coordination and core flexibility."
+      },
+      {
+        "lvl": "LEVEL 03 – INTERMEDIATE",
+        "desc": "Multi-strike combinations, pad-work rhythm, structured belt grading tests and guided partner drills."
+      },
+      {
+        "lvl": "LEVEL 04 – ADVANCED",
+        "desc": "Tactical sparring fluency, weapon/staff skills, high-output stamina and referee competition rules."
+      },
+      {
+        "lvl": "LEVEL 05 – BLACK BELT / CHAMPIONSHIP",
+        "desc": "Leadership coaching under Master Anndlee, national/international tournament preparation and black belt excellence."
+      }
+    ]
+  },
+  "team": {
+    "items": [
+      {
+        "name": "MASTER ANNDLEE ANAND KUMAR",
+        "role": "Founder | General Secretary | Head Coach | 3RD DAN BLACK BELT",
+        "isMaster": true,
+        "avatar": "/assets/photos/master-anndlee.webp",
+        "creds": [
+          "World Taekwondo Champion; International Kung Fu Medalist; National Kickboxing Medalist.",
+          "Over 15 years’ coaching & martial arts experience across Tamil Nadu.",
+          "Trained 8,000+ students under Coimbatore’s unified six-discipline academy system."
+        ]
+      },
+      {
+        "name": "ABISHEK B.",
+        "role": "Senior Coach | 1ST DAN BLACK BELT",
+        "isMaster": false,
+        "avatar": "/assets/photos/black-belts-dan.webp",
+        "creds": [
+          "Three-time WAKO India National Kickboxing Champion.",
+          "ISKA International Kickboxing Bronze Medalist; two-time WAKO India International Kickboxing Silver Medalist.",
+          "Certified international kickboxing coaching-camp participant (three times)."
+        ]
+      },
+      {
+        "name": "SINGATAMIZHAN",
+        "role": "Coach | 1ST DAN BLACK BELT",
+        "isMaster": false,
+        "avatar": "/assets/photos/gallery-taekwondo-dan1.webp",
+        "creds": [
+          "Two-time WAKO Kickboxing National Champion; ISKA Kickboxing National Champion.",
+          "Completed two international kickboxing coaching camps."
+        ]
+      },
+      {
+        "name": "DIVIN V.",
+        "role": "Coach | 1ST DAN Black Belts in Kung Fu, Taekwondo & Karate",
+        "isMaster": false,
+        "avatar": "/assets/photos/anndlee-taekwondo-championship.webp",
+        "creds": [
+          "Two-time WAKO India National Champion; ISKA India National Kickboxing Champion.",
+          "1ST DAN Black Belts in Kung Fu, Taekwondo and Karate.",
+          "International coaching-camp certifications."
+        ]
+      },
+      {
+        "name": "LAKSHAN M",
+        "role": "Coach | International Kickboxing Medalist & 2x National Champion",
+        "isMaster": false,
+        "avatar": "/assets/photos/anndlee-iska-championship-team.webp",
+        "creds": [
+          "International Kickboxing Medalist.",
+          "Three-time State / National Gold Medalist; two-time National Champion.",
+          "Certified participant in a National Kickboxing Coaching Camp."
+        ]
+      }
+    ]
+  },
+  "gallery": {
+    "items": [
+      {
+        "img": "/assets/photos/anndlee-iska-championship-team.webp",
+        "cat": "International Competitions",
+        "cap": "ISKA Championship Team Victory"
+      },
+      {
+        "img": "/assets/photos/anndlee-taekwondo-championship.webp",
+        "cat": "Championships",
+        "cap": "Taekwondo Championship Gold Squad"
+      },
+      {
+        "img": "/assets/photos/anndlee-team-india-gate.webp",
+        "cat": "International Competitions",
+        "cap": "Team India Martial Arts Contingent"
+      },
+      {
+        "img": "/assets/photos/hero-belt-grading.webp",
+        "cat": "Belt Grading",
+        "cap": "Official Belt Grading Milestone Ceremony"
+      },
+      {
+        "img": "/assets/photos/black-belts-dan.webp",
+        "cat": "State & National Competitions",
+        "cap": "Black Belt Dan Cohort & Medalist Squad"
+      },
+      {
+        "img": "/assets/photos/hero-kid-kick.webp",
+        "cat": "Training",
+        "cap": "Youth Kick Technique & Focus Drill"
+      },
+      {
+        "img": "/assets/photos/master-anndlee-kids-training.webp",
+        "cat": "Training",
+        "cap": "Master Anndlee Youth Training Session"
+      },
+      {
+        "img": "/assets/photos/gallery-grading-trophies.webp",
+        "cat": "Belt Grading",
+        "cap": "Belt Grading Trophies & Rank Recognition"
+      },
+      {
+        "img": "/assets/photos/gallery-kickboxing-victory.webp",
+        "cat": "Championships",
+        "cap": "Kickboxing Podium & Championship Honours"
+      },
+      {
+        "img": "/assets/photos/gallery-codista-hall.webp",
+        "cat": "State & National Competitions",
+        "cap": "CODISTA District & State Competition Hall"
+      },
+      {
+        "img": "/assets/photos/master-anndlee-family-medals.webp",
+        "cat": "Academy Events",
+        "cap": "Master Anndlee & Medal Winning Champions"
+      },
+      {
+        "img": "/assets/photos/gallery-certificate-ceremony.webp",
+        "cat": "Academy Events",
+        "cap": "Certificate Distribution & Student Recognition"
+      }
+    ]
+  },
+  "why": {
+    "items": [
+      {
+        "label": "01 · LEADERSHIP",
+        "heading": "EXPERIENCED LEADERSHIP",
+        "desc": "15+ years of World Champion mentorship under Master Anndlee Anand Kumar (3rd Dan Black Belt).",
+        "img": "/assets/photos/master-anndlee.webp"
+      },
+      {
+        "label": "02 · SIX ARTS",
+        "heading": "SIX DISCIPLINES",
+        "desc": "Kickboxing, Taekwondo, Kung Fu, Boxing, Gymnastics & SILAMBAM under one unified fee.",
+        "img": "/assets/photos/anndlee-iska-championship-team.webp"
+      },
+      {
+        "label": "03 · SYLLABUS",
+        "heading": "STRUCTURED TRAINING",
+        "desc": "Progressive 5-level syllabus from complete beginners at age 4+ to black belt readiness.",
+        "img": "/assets/photos/hero-belt-grading.webp"
+      },
+      {
+        "label": "04 · PODIUMS",
+        "heading": "CHAMPIONSHIP EXPOSURE",
+        "desc": "Clear path to CDAKA, TNSKA, WAKO India, ISKA India, CODISTA & TNTA tournaments.",
+        "img": "/assets/photos/anndlee-taekwondo-championship.webp"
+      },
+      {
+        "label": "05 · ALL AGES",
+        "heading": "TRAINING FOR EVERYONE",
+        "desc": "Welcoming kids, teens, adults, seniors, women and specialized coaching for dancers & athletes.",
+        "img": "/assets/photos/hero-kid-kick.webp"
+      },
+      {
+        "label": "06 · FOUR CENTRES",
+        "heading": "MULTIPLE BRANCHES",
+        "desc": "Train at NGGO Colony HQ, Narasimhanaickenpalayam, Koundampalayam & Sathyamangalam.",
+        "img": "/assets/photos/anndlee-team-india-gate.webp"
+      },
+      {
+        "label": "07 · EQUIPMENT",
+        "heading": "ACADEMY EXPERIENCE",
+        "desc": "Combat ring, tatami safety mats, heavy punching bags, gymnastics equipment & crash mats.",
+        "img": "/assets/photos/gallery-codista-hall.webp"
+      }
+    ]
+  },
+  "strengths": {
+    "items": [
+      {
+        "title": "4.8 RATING",
+        "desc": "Trusted by 190+ Google reviews across Coimbatore & nearby centres.",
+        "linkText": "Read Google Reviews ↗",
+        "url": "https://www.google.com/maps/search/?api=1&query=Anndlee+Block+Belt+Academy+NGGO+Colony+Coimbatore"
+      },
+      {
+        "title": "OFFICIAL AFFILIATIONS",
+        "desc": "CDAKA · TNSKA · WAKO India · ISKA India · CODISTA · TNTA.",
+        "linkText": "About Academy ↗",
+        "url": "#gate"
+      },
+      {
+        "title": "WORLD CHAMPION LEADERSHIP",
+        "desc": "Founded & coached directly by Master Anndlee Anand Kumar (3rd Dan).",
+        "linkText": "Meet The Team ↗",
+        "url": "#leadership"
+      },
+      {
+        "title": "SAFE FOR WOMEN & KIDS",
+        "desc": "Supervised age groups, safety mats and confidence-building self-defence.",
+        "linkText": "Book Free Trial ↗",
+        "url": "#eternity"
+      },
+      {
+        "title": "AGES 4+",
+        "desc": "Programs welcoming children, teens, adults and seniors at every level.",
+        "linkText": "See 6 Sports ↗",
+        "url": "#lessons"
+      }
+    ]
+  },
+  "reviews": {
+    "items": [
+      {
+        "stars": "★★★★★",
+        "text": "Parents across NGGO Colony, Thudiyalur & Koundampalayam highlight visible growth in children’s discipline, concentration, stamina and practical self-defence.",
+        "author": "Parent Community Highlight",
+        "meta": "Coimbatore Centres"
+      },
+      {
+        "stars": "★★★★★",
+        "text": "Valued for offering six martial arts and sports disciplines under one unified fee structure with proper combat ring, tatami safety mats and attentive black belt coaches.",
+        "author": "Training Standards Highlight",
+        "meta": "Ages 4+ & Adults"
+      },
+      {
+        "stars": "★★★★★",
+        "text": "Recognised affiliations with CDAKA, TNSKA, WAKO India, ISKA India, CODISTA and TNTA support dedicated students through district, state and national championships.",
+        "author": "Competitive Track Highlight",
+        "meta": "4.8 ★ Verified Rating"
+      }
+    ]
+  },
+  "faqs": {
+    "items": [
+      {
+        "q": "Where are the academy branches located?",
+        "a": "Our NGGO Colony Main Headquarters is at IV/320, Main Road, near NGGO Colony Four Corner, Ashokapuram, Thudiyalur, Coimbatore – 641022. Additional branches operate in Narasimhanaickenpalayam (641031), Koundampalayam (641030) and Sathyamangalam (638401, partnered with Green Turf Academy)."
+      },
+      {
+        "q": "What 6 sports and martial arts are taught?",
+        "a": "We teach Kickboxing, Taekwondo, Kung Fu, Boxing, Gymnastics and SILAMBAM - தமிழ் சிலம்பம் under Master Anndlee Anand Kumar, alongside practical self-defence and fitness."
+      },
+      {
+        "q": "Do I have to pay a separate fee for each martial art?",
+        "a": "No. The academy follows one unified fee structure across all six training disciplines. Students can focus on one discipline or explore multiple programmes under the same membership fee, subject to schedule availability."
+      },
+      {
+        "q": "Can I choose only one or two martial arts?",
+        "a": "Yes. Attending all six sports is not compulsory — you can specialize in one discipline, combine two, or pair martial arts with fitness based on your goals."
+      },
+      {
+        "q": "Is Anndlee Block Belt Academy officially affiliated?",
+        "a": "Yes. Stated official affiliations include CDAKA, TNSKA, WAKO India, ISKA India, CODISTA and Tamil Nadu Taekwondo Association (TNTA)."
+      },
+      {
+        "q": "What are the benefits for school and college students?",
+        "a": "Training in affiliated programmes supports participation in properly sanctioned competitions and earns recognised certificates and achievements that can be helpful for school and college sports records."
+      },
+      {
+        "q": "How do I book my free trial or doorstep personal training?",
+        "a": "Click BOOK YOUR FREE TRIAL anywhere on this website, choose Academy Training or Personal Training at Your Location, and submit straight to WhatsApp (+91 95002 08272)."
+      }
+    ]
+  },
+  "branches": {
+    "items": [
+      {
+        "id": "nggo",
+        "badge": "Ashokapuram (NGGO Colony) · Main Headquarters",
+        "name": "Ashokapuram (NGGO Colony) Branch",
+        "address": "Anndlee Kick boxing Academy — Located at IV/320, Main Road, NGGO Colony, Ashokapuram, Thudiyalur, Coimbatore, Tamil Nadu – 641022",
+        "phone": "+91 95002 08272",
+        "progs": "Kickboxing, Taekwondo, Kung Fu, Boxing, Gymnastics & SILAMBAM - தமிழ் சிலம்பம்",
+        "map_query": "Anndlee Kick boxing Academy IV/320 Main Road NGGO Colony Ashokapuram Coimbatore 641022"
+      },
+      {
+        "id": "nsn",
+        "badge": "Narasimhanaickenpalayam Branch",
+        "name": "Narasimhanaickenpalayam Branch",
+        "address": "Anndlee Block Belt Academy — Located in Samy Complex on Mettupalayam Main Road (above State Bank of India), Narasimhanaickenpalayam, Coimbatore, Tamil Nadu – 641031",
+        "phone": "+91 95002 08272",
+        "progs": "Kickboxing, Taekwondo, Kung Fu, Boxing, Gymnastics & Silambam",
+        "map_query": "Anndlee Block Belt Academy Samy Complex Mettupalayam Main Road Narasimhanaickenpalayam Coimbatore 641031"
+      },
+      {
+        "id": "kavundam",
+        "badge": "Kavundampalayam Branch",
+        "name": "Kavundampalayam Branch",
+        "address": "AnndLee Kick boxing Academy — Located on the 2nd Floor, 5/11, Union Road (near City Bakery), Kavundampalayam, Coimbatore, Tamil Nadu – 641030",
+        "phone": "+91 95002 08272",
+        "progs": "Kickboxing, Boxing, Taekwondo, Kung Fu, Gymnastics & Practical Self-Defence",
+        "map_query": "AnndLee Kick boxing Academy Union Road Kavundampalayam Coimbatore 641030"
+      },
+      {
+        "id": "sathy",
+        "badge": "Partnered with Green Turf Academy",
+        "name": "Sathyamangalam Branch",
+        "address": "Anndlee Block Belt Academy — Tippu Sultan Road, Opposite PK Mobiles, Northpet (Partnered with Green Turf Academy), Sathyamangalam, Tamil Nadu – 638401",
+        "phone": "+91 95002 08272",
+        "progs": "Multi-Discipline Martial Arts, Kickboxing, Taekwondo & Youth Conditioning",
+        "map_query": "Green Turf Academy Tippu Sultan Road Sathyamangalam 638401"
+      }
+    ]
+  }
+}

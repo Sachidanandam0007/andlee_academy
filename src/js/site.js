@@ -21,6 +21,7 @@
     if (/^data:text\/html/i.test(t)) return '';
     if (PHOTO_BANK && PHOTO_BANK[t]) return PHOTO_BANK[t];
     if (allowBlob && /^blob:/i.test(t)) return t;
+    if (/^#[a-z0-9-]+$/i.test(t)) return t;
     if (/^(https?:|mailto:|tel:|assets\/|data:image\/|data:video\/)/i.test(t)) return t;
     return '';
   }
@@ -207,6 +208,32 @@
   window.addEventListener('keydown', function(ev){
     if (ev.key === 'Escape') { closeVideoLightbox(); closePhotoLightbox(); closeBookingModal(); }
   });
+
+  /* Hidden owner entrance (no visible link). Desktop: Ctrl + Alt + O + P. Phone/tablet: hold the footer logo for 3 seconds.
+     /admin is protected by Google sign-in (allowed Gmail only) and the owner password, so finding it gives nothing away. */
+  var ownerKeys = {};
+  window.addEventListener('keydown', function(ev){
+    var c = String(ev.code || '').toLowerCase();
+    if (c === 'keyo' || c === 'keyp') ownerKeys[c] = true;
+    if (ev.ctrlKey && ev.altKey && ownerKeys.keyo && ownerKeys.keyp) { ownerKeys = {}; ev.preventDefault(); window.location.href = '/admin/'; }
+  });
+  window.addEventListener('keyup', function(ev){ delete ownerKeys[String(ev.code || '').toLowerCase()]; });
+  window.addEventListener('blur', function(){ ownerKeys = {}; });
+  (function(){
+    var logo = document.querySelector('#footer img[data-cms-main-logo]'); if (!logo) return;
+    var t = null;
+    var start = function(){ clearTimeout(t); t = setTimeout(function(){ window.location.href = '/admin/'; }, 3000); };
+    var stop = function(){ clearTimeout(t); };
+    logo.addEventListener('pointerdown', start);
+    ['pointerup', 'pointerleave', 'pointercancel'].forEach(function(e){ logo.addEventListener(e, stop); });
+    // iPhone/Android show a "save image" menu on long press; block it on this logo so the hold can finish
+    logo.addEventListener('contextmenu', function(e){ e.preventDefault(); });
+    logo.style.webkitTouchCallout = 'none';
+    logo.style.webkitUserSelect = 'none';
+    logo.style.userSelect = 'none';
+    logo.style.touchAction = 'none';
+    logo.setAttribute('draggable', 'false');
+  })();
 
   /* ---------------- 2. Cloth Engine Hook ---------------- */
   window.__anndleeMountAllCloth = function(){
@@ -928,7 +955,22 @@
     }).join('');
   }
 
+  /* phone, WhatsApp and social links everywhere on the page follow the published Academy details */
+  function applySettings(){
+    var phone = String(SETTINGS.phone || ''), tel = '+' + phone.replace(/\D/g, '');
+    if (tel.length > 8) document.querySelectorAll('a[href^="tel:"]').forEach(function(a){
+      a.href = 'tel:' + tel;
+      a.childNodes.forEach(function(n){ if (n.nodeType === 3 && /\+?\d[\d ]{8,}/.test(n.nodeValue)) n.nodeValue = n.nodeValue.replace(/\+?\d[\d ]{8,}\d/, phone); });
+    });
+    if (WA_PHONE) document.querySelectorAll('a[href*="wa.me/"]').forEach(function(a){ a.href = a.href.replace(/wa\.me\/\d+/, 'wa.me/' + WA_PHONE); });
+    [['instagram.com', SETTINGS.instagram], ['youtube.com', SETTINGS.youtube], ['facebook.com', SETTINGS.facebook]].forEach(function(pair){
+      var u = safeUrl(pair[1] || '');
+      document.querySelectorAll('a[href*="' + pair[0] + '"]').forEach(function(a){ if (/^https:/.test(u)) a.href = u; else if (pair[1] === '') a.style.display = 'none'; });
+    });
+  }
+
   function renderAll(){
+    try { applySettings(); } catch(e){}
     renderHeroAndLogos();
     renderAchievements();
     renderReelsAndCards();

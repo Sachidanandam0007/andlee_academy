@@ -2,7 +2,7 @@
   "name": "anndlee-site",
   "version": "2.0.0",
   "private": true,
-  "description": "Anndlee Block Belt Academy website (Cloudflare Pages + /admin CMS)",
+  "description": "Anndlee Block Belt Academy website + private Owner Studio (Cloudflare Pages, D1, R2)",
   "type": "module",
   "engines": {
     "node": ">=20"
@@ -10,13 +10,17 @@
   "scripts": {
     "build": "node tools/build.mjs",
     "verify": "python3 tools/verify.py dist",
-    "check": "node --test tests/*.test.mjs && node tools/build.mjs && python3 tools/verify.py dist",
+    "check": "node tools/build.mjs && python3 tools/verify.py dist",
     "preview": "node tools/serve.mjs 8788",
-    "test": "node --test tests/*.test.mjs"
+    "dev:full": "sh tests/run-dev.sh",
+    "test:full": "sh tests/run-all.sh",
+    "deploy": "node tools/deploy.mjs"
   },
   "dependencies": {
-    "@sveltia/cms": "^5.14.0",
     "sharp": "^0.35.6"
   },
-  "license": "UNLICENSED"
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "wrangler": "^4.176.0"
+  }
 }

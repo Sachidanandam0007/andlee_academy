@@ -1,43 +1,45 @@
-# Editing the website (for the academy)
+# Owner Studio guide (for the academy)
 
-Go to **https://yourdomain.in/admin** on a phone or computer and press **Sign In with GitHub**.
+The Owner Studio is a private page where you change the website yourself: text, photos and videos.
+It works on iPhone, Android, iPad and computers.
 
-## Change text
-1. Pick a section on the left (for example **FAQ** or **Coaches**).
-2. Change the words.
-3. Press **Save**. The live website updates in about 1–2 minutes.
+## Opening it
+- **On a computer:** on the website, press **Ctrl + Alt + O + P** together, or go to `yourdomain.in/admin`.
+- **On a phone or tablet:** scroll to the bottom of the website and **hold the academy logo for 3 seconds**, or open `yourdomain.in/admin`.
+  Tip: once you're in, add it to your home screen (Safari: Share ▸ Add to Home Screen; Chrome: ⋮ ▸ Add to Home screen).
 
-## Change or add a photo
-1. Open the section (Gallery, Coaches, Six sports, Top of page…).
-2. Tap the photo ▸ **Replace** (or **Add** in the Gallery) ▸ choose a photo from your phone or computer.
-3. Press **Save**.
-Photos are made smaller and converted automatically, so a normal phone photo is fine (up to 15 MB).
+## Signing in (two steps)
+1. **Sign in with Google** using the academy Gmail. Only the approved Gmail addresses get past this step.
+2. **Owner login:** username `admin` and the owner password.
+You're signed out automatically after 2 hours without activity.
 
-## Change or add a reel video
-1. Open **Reels (videos)**.
-2. Tap the video field ▸ upload an MP4 (**max 25 MB**; a 15–30 second clip is ideal).
-3. Press **Save**. Up to 5 reels are shown.
-If a video is bigger than 25 MB, make it shorter or ask your developer to compress it.
+## Changing things
+1. Choose a section: the menu on the left (computer) or the drop-down at the top (phone).
+2. Tap an item to open it, change the text, or tap **Upload photo** / **Upload video**.
+3. **Save draft** keeps your work without changing the website.
+4. **Publish** puts it on the live website. Refresh the website after about a minute to see it.
 
-## What each section controls
-| Section | On the website |
-|---|---|
-| Academy details | Name, phone, WhatsApp, social links, logos, website address |
-| Top of page | Badge, intro text, button, Google rating, the 3 floating photo cards |
-| Achievement counters | World, 20+, 60+ … |
-| Reels (videos) | The 5 videos |
-| Achiever photo cards | The rising photo cards |
-| Six sports | Kickboxing, Taekwondo, Kung Fu, Boxing, Gymnastics, Silambam |
-| Five levels | The 5 levels to mastery |
-| Coaches | Coach cards; tick "Head coach" for Master Anndlee's big card |
-| Gallery | Photos, categories, captions |
-| Why choose us / Strength cards | The highlight cards |
-| Reviews | Use **real** Google reviews only, with the reviewer's name |
-| FAQ | Questions and answers (these also appear in Google) |
-| Branches | Names, addresses, phone and map search text |
+Use the **↑ ↓** buttons to change the order, **✕** to delete, and **+ Add** to add a new item.
 
-## Good to know
-- Every save is kept in GitHub's history, so any mistake can be undone. Ask your developer, or roll back to the previous version in Cloudflare with one click.
-- Typing code into a field is safe: it shows as plain text and can't run on the website.
-- Only people your developer adds can sign in. Keep 2-factor authentication on in your GitHub account, and never share the login.
-- Use only real reviews, real results and photos you have permission to use.
+## Photos
+- Any phone photo works. It's resized and compressed automatically before uploading (a 5 MB photo becomes about 200 KB).
+- **iPhone:** if a photo is refused, go to Settings ▸ Camera ▸ Formats ▸ **Most Compatible**, or send yourself the photo as a JPG.
+- **Choose from library** reuses a photo you already uploaded.
+
+## Videos (Reels)
+- MP4 from any phone. Short clips (15–30 seconds, under 30 MB) play fastest for visitors. The maximum is 95 MB.
+- Up to 5 reels.
+
+## Mistakes are easy to undo
+**More ▸ Version history** lists every publish. **Restore** loads an older version; press **Publish** to make it live again.
+
+## More menu
+- **Photos & videos:** everything you uploaded. Files used on the website can't be deleted by accident.
+- **Change password:** this signs out every other device.
+- **Activity log:** who signed in, saved, published or uploaded, and when.
+- **Sign out.**
+
+## Keep it safe
+- Never share the owner password or your Gmail password. Turn on Google 2-Step Verification for the Gmail.
+- After 5 wrong passwords the login pauses for 15 minutes. That's protection, not a fault.
+- Use only real reviews (with the name shown on Google), real results, and photos you have permission to use.

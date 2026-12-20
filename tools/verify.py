@@ -89,7 +89,8 @@ if re.search(r'\son[a-z]+\s*=\s*"', html): fail('inline event handler (onclick=.
 secret_patterns = {
     'password hash / default admin': r'DEFAULT_PW_HASH|cms_pass|DEFAULT_ID\s*=',
     'Google API key': r'AIza[0-9A-Za-z_-]{30,}', 'private key': r'-----BEGIN (RSA |EC )?PRIVATE KEY',
-    'Cloudflare deploy hook': r'api\.cloudflare\.com/client/v4/pages/webhooks/deploy_hooks/[0-9a-f-]{20,}',
+    'Cloudflare API token': r'\b[A-Za-z0-9_-]{40}\b(?=.*cloudflare)',
+    'D1/R2 binding secrets': r'client_secret|ADMIN_PASSWORD',
     'GitHub token': r'gh[pousr]_[A-Za-z0-9]{30,}', 'Supabase service key': r'service_role',
 }
 for r, _, fs in os.walk(D):
@@ -103,7 +104,19 @@ for r, _, fs in os.walk(D):
                 if re.search(pat, t): fail(f'{name} found in {os.path.relpath(fp, D)}')
 ext = set(re.findall(r'(?:src|href)="(https?://[^/"]+)', html))
 allowed = {site, 'https://www.google.com', 'https://maps.google.com', 'https://wa.me', 'https://www.instagram.com', 'https://www.youtube.com', 'https://forgeyourimpression.com'}
-for o in sorted(ext - allowed): warn(f'page links to an outside site: {o}')
+for o in sorted(ext - allowed):
+    if not re.match(r'^https://media\.[a-z0-9.-]+$', o): warn(f'page links to an outside site: {o}')
+
+# ---- Owner Studio + server routes
+for f in ['admin/index.html', 'admin/admin.js', 'admin/admin.css', 'admin/schema.js', 'admin/default-content.json', '_routes.json']:
+    if not os.path.exists(os.path.join(D, f)): fail(f'missing {f}')
+try:
+    routes = json.load(open(os.path.join(D, '_routes.json')))
+    if routes.get('include') != ['/admin/*']: fail('_routes.json must send only /admin/* to server code (public pages stay free static files)')
+except Exception as e: fail(f'_routes.json unreadable: {e}')
+if '/admin/*' not in hdr or "frame-ancestors 'none'" not in hdr.split('/admin/*', 1)[1].split('\n\n')[0]: fail('/admin/* must have its own strict CSP with frame-ancestors none')
+if 'Disallow: /admin/' not in robots: fail('robots.txt must keep /admin/ out of search engines')
+if re.search(r'href="/admin', html): fail('the public page must not link to /admin (it is hidden)')
 
 # ---- weight
 size = os.path.getsize(os.path.join(D, 'index.html'))

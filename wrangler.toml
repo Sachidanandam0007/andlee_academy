@@ -1,0 +1,29 @@
+# Cloudflare Pages project: website + owner CMS. Deploy with:  npm run deploy
+name = "anndlee-website"
+pages_build_output_dir = "./dist"
+compatibility_date = "2026-12-01"
+
+[vars]
+# Your website address (no slash at the end). Canonical links, sitemap, robots.txt and llms.txt use it.
+SITE_URL = "https://anddlee.netlify.app"
+# Optional Microsoft Clarity project ID (free visitor heatmaps). Leave empty to turn off.
+CLARITY_ID = ""
+# Public address of the R2 media bucket (Cloudflare ▸ R2 ▸ bucket ▸ Settings ▸ Custom Domains)
+MEDIA_URL = "https://media.yourdomain.in"
+ADMIN_USERNAME = "admin"
+# Cloudflare Zero Trust ▸ Settings ▸ Custom Pages: your team domain
+ACCESS_TEAM_DOMAIN = "yourteam.cloudflareaccess.com"
+# Cloudflare Zero Trust ▸ Access ▸ Applications ▸ (your app) ▸ Overview: Application Audience (AUD) Tag
+ACCESS_AUD = "paste-the-aud-tag-here"
+# Gmail addresses allowed into /admin (also add them in the Access policy)
+OWNER_EMAILS = "anandamsachin@gmail.com,anndleekickboxingacademy@gmail.com"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "anndlee-cms"
+database_id = "paste-the-database-id-here"   # from: npx wrangler d1 create anndlee-cms
+migrations_dir = "migrations"
+
+[[r2_buckets]]
+binding = "MEDIA"
+bucket_name = "anndlee-media"
