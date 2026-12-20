@@ -7,16 +7,16 @@
     "instagram": "https://www.instagram.com/anndleekickboxingacademy/",
     "youtube": "https://www.youtube.com/@anndleekickboxingacademy8180",
     "facebook": "",
-    "affiliations": "CDAKA, TNSKA, WAKO India, ISKA India, CODISTA, Tamil Nadu Taekwondo Association (TNTA)",
+    "affiliations": "CDAKA, ISKA India, ISKA TN, CODISTA, Tamil Nadu Taekwondo Association (TNTA)",
     "about_text": "Founded by World Champion Master Anndlee Anand Kumar (3rd Dan Black Belt, over 15 years coaching experience), Anndlee Block Belt Academy unites structured discipline, competitive excellence and lifelong fitness for ages 4+ across NGGO Colony, Narasimhanaickenpalayam, Kavundampalayam and Sathyamangalam.",
     "logo_main": "/assets/photos/anndlee-block-belt-logo.png",
-    "logo_kb": "/assets/photos/anndlee-kickboxing-logo.jpg",
+    "logo_kb": "/assets/photos/anndlee-kickboxing-logo-new.png",
     "personal_photo": "/assets/photos/hero-kid-kick.webp"
   },
   "hero": {
     "wing_badge": "AnndLee Kick-Boxing Wing · Affiliated Under Master Anndlee",
     "sub": "Six martial arts and sports disciplines. One academy. One training community.",
-    "age_line": "Training for ages 4+ — children, teenagers, adults and seniors; boys, girls, women and men.",
+    "age_line": "Training for ages 4+ — children, teenagers, adults and seniors, including boys, girls, women and men.",
     "cta_text": "BOOK YOUR FREE TRIAL →",
     "rating_value": "4.8",
     "review_count": "190+",
@@ -46,8 +46,8 @@
         "txt": "World Taekwondo Champions developed through Anndlee Block Belt Academy."
       },
       {
-        "val": "3 Bronze",
-        "txt": "Three bronze medalists at the World Hanmadang Taekwondo Championships."
+        "val": "3 International Bronze",
+        "txt": "Three international bronze medalists at the World Hanmadang Taekwondo Championships, South Korea."
       },
       {
         "val": "20+",
@@ -151,7 +151,7 @@
         "intro": "A dynamic combat sport combining crisp punches, powerful kicks, fitness and practical fighting skills.",
         "training": "Focus mitts, heavy bag intervals, defensive slips/blocks, kick-punch combinations and supervised sparring.",
         "benefits": "Explosive cardio fitness, weight management, sharpened reflexes, confidence and ring readiness.",
-        "events": "CDAKA, TNSKA, WAKO India & ISKA India district, state, national and international championships."
+        "events": "CDAKA, ISKA India & ISKA TN district, state, national and international championships."
       },
       {
         "id": "taekwondo",
@@ -389,7 +389,7 @@
       {
         "label": "04 · PODIUMS",
         "heading": "CHAMPIONSHIP EXPOSURE",
-        "desc": "Clear path to CDAKA, TNSKA, WAKO India, ISKA India, CODISTA & TNTA tournaments.",
+        "desc": "Clear path to CDAKA, ISKA India, ISKA TN, CODISTA & TNTA tournaments.",
         "img": "/assets/photos/anndlee-taekwondo-championship.webp"
       },
       {
@@ -422,7 +422,7 @@
       },
       {
         "title": "OFFICIAL AFFILIATIONS",
-        "desc": "CDAKA · TNSKA · WAKO India · ISKA India · CODISTA · TNTA.",
+        "desc": "CDAKA · ISKA India · ISKA TN · CODISTA · TNTA.",
         "linkText": "About Academy ↗",
         "url": "#gate"
       },
@@ -462,7 +462,7 @@
       },
       {
         "stars": "★★★★★",
-        "text": "Recognised affiliations with CDAKA, TNSKA, WAKO India, ISKA India, CODISTA and TNTA support dedicated students through district, state and national championships.",
+        "text": "Recognised affiliations with CDAKA, ISKA India, ISKA TN, CODISTA and TNTA support dedicated students through district, state and national championships.",
         "author": "Competitive Track Highlight",
         "meta": "4.8 ★ Verified Rating"
       }
@@ -488,7 +488,7 @@
       },
       {
         "q": "Is Anndlee Block Belt Academy officially affiliated?",
-        "a": "Yes. Stated official affiliations include CDAKA, TNSKA, WAKO India, ISKA India, CODISTA and Tamil Nadu Taekwondo Association (TNTA)."
+        "a": "Yes. Official affiliations include CDAKA, ISKA India, ISKA TN, CODISTA and Tamil Nadu Taekwondo Association (TNTA)."
       },
       {
         "q": "What are the benefits for school and college students?",
@@ -509,7 +509,9 @@
         "address": "Anndlee Kick boxing Academy — Located at IV/320, Main Road, NGGO Colony, Ashokapuram, Thudiyalur, Coimbatore, Tamil Nadu – 641022",
         "phone": "+91 95002 08272",
         "progs": "Kickboxing, Taekwondo, Kung Fu, Boxing, Gymnastics & SILAMBAM - தமிழ் சிலம்பம்",
-        "map_query": "Anndlee Kick boxing Academy IV/320 Main Road NGGO Colony Ashokapuram Coimbatore 641022"
+        "map_query": "Anndlee Kick boxing Academy IV/320 Main Road NGGO Colony Ashokapuram Coimbatore 641022",
+        "map_url": "https://maps.app.goo.gl/9Hg4UcFaxPG2br3RA",
+        "embed_url": ""
       },
       {
         "id": "nsn",
@@ -518,7 +520,9 @@
         "address": "Anndlee Block Belt Academy — Located in Samy Complex on Mettupalayam Main Road (above State Bank of India), Narasimhanaickenpalayam, Coimbatore, Tamil Nadu – 641031",
         "phone": "+91 95002 08272",
         "progs": "Kickboxing, Taekwondo, Kung Fu, Boxing, Gymnastics & Silambam",
-        "map_query": "Anndlee Block Belt Academy Samy Complex Mettupalayam Main Road Narasimhanaickenpalayam Coimbatore 641031"
+        "map_query": "Anndlee Block Belt Academy Samy Complex Mettupalayam Main Road Narasimhanaickenpalayam Coimbatore 641031",
+        "map_url": "https://maps.app.goo.gl/j31m7b3fkYUG6YZp8",
+        "embed_url": ""
       },
       {
         "id": "kavundam",
@@ -527,7 +531,9 @@
         "address": "AnndLee Kick boxing Academy — Located on the 2nd Floor, 5/11, Union Road (near City Bakery), Kavundampalayam, Coimbatore, Tamil Nadu – 641030",
         "phone": "+91 95002 08272",
         "progs": "Kickboxing, Boxing, Taekwondo, Kung Fu, Gymnastics & Practical Self-Defence",
-        "map_query": "AnndLee Kick boxing Academy Union Road Kavundampalayam Coimbatore 641030"
+        "map_query": "AnndLee Kick boxing Academy Union Road Kavundampalayam Coimbatore 641030",
+        "map_url": "https://maps.app.goo.gl/qWk6dGTug7QoeNpbA",
+        "embed_url": ""
       },
       {
         "id": "sathy",
@@ -536,7 +542,9 @@
         "address": "Anndlee Block Belt Academy — Tippu Sultan Road, Opposite PK Mobiles, Northpet (Partnered with Green Turf Academy), Sathyamangalam, Tamil Nadu – 638401",
         "phone": "+91 95002 08272",
         "progs": "Multi-Discipline Martial Arts, Kickboxing, Taekwondo & Youth Conditioning",
-        "map_query": "Green Turf Academy Tippu Sultan Road Sathyamangalam 638401"
+        "map_query": "Green Turf Academy Tippu Sultan Road Sathyamangalam 638401",
+        "map_url": "https://maps.app.goo.gl/uzqDcq1GmmQQ1jbNA",
+        "embed_url": ""
       }
     ]
   }

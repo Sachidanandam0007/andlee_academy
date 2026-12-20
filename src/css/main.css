@@ -1500,3 +1500,26 @@ body[data-layout-story="b"] .gate-stats > div span{ color:#d5ddd7; font-size:10p
 
 /* fix: page could scroll a few pixels sideways */
 html{overflow-x:clip}
+
+/* ===== Dec 2026 design updates ===== */
+/* Hero headline in Times New Roman (Tinos is the same letter shapes, used where Times New Roman isn't installed, e.g. Android) */
+@font-face{font-family:'Tinos';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/tinos-400.woff2) format('woff2');}
+@font-face{font-family:'Tinos';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/tinos-700.woff2) format('woff2');}
+#hero-headline, #hero-headline span{font-family:"Times New Roman", Tinos, Times, Georgia, serif !important; font-weight:400 !important; letter-spacing:.015em !important;}
+#hero-headline{line-height:1.02;}
+
+/* Bigger header brand: logo + ANNDLEE + BLOCK BELT ACADEMY · COIMBATORE */
+.nav .brand img{width:50px;height:50px;}
+.nav .brand-tx b{font-size:18px;letter-spacing:.2em;}
+.nav .brand-tx i{font-size:11px;letter-spacing:.16em;margin-top:4px;}
+@media (max-width:760px){
+  .nav .brand img{width:44px;height:44px;}
+  .nav .brand-tx b{font-size:16px;}
+  .nav .brand-tx i{font-size:9.5px;letter-spacing:.12em;}
+}
+
+/* New kick-boxing logo: show the whole badge and belt (no round crop, no white disc) */
+img[data-cms-kb-logo], .kb-wing-badge img, .prog-kb-mark, img.kb{object-fit:contain !important;background:transparent !important;border-radius:0 !important;border:0 !important;}
+.kb-wing-badge img{width:30px;height:34px;}
+.prog-kb-mark{width:34px;height:38px;}
+.foot-brand-logos img.kb{width:50px;height:56px;}

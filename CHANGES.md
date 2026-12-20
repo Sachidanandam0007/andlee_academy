@@ -1,7 +1,17 @@
 # What changed from the original index.html
 
-**Design: unchanged.** Same markup, styles, 3D scene, animations and all 13 sections. Side by side on desktop and phone,
-every section sits in the same position.
+**Design: the original**, with the same markup, styles, 3D scene, animations and all 13 sections, **plus the updates you asked for** (below).
+
+## Design updates requested (20 Dec 2026)
+- Hero headline "Train hard. Fight smart. Transform lives." in **Times New Roman** (Tinos, the same letter shapes, on phones without it).
+- Age line: "Training for ages 4+ — children, teenagers, adults and seniors, including boys, girls, women and men."
+- **New AnndLee Kick-Boxing Academy logo** everywhere the kick-boxing logo appears (hero badge, sport cards, footer), shown whole with its belt.
+- Header "ANNDLEE · BLOCK BELT ACADEMY · COIMBATORE" is bigger.
+- Official affiliations: CDAKA, ISKA India, **ISKA TN**, CODISTA, TNTA (TNSKA and WAKO India removed everywhere they were listed as affiliations;
+  coaches' own WAKO championship titles are kept, as they are achievements).
+- Proven experience: "**3 International Bronze** … World Hanmadang Taekwondo Championships, **South Korea**."
+- Free-trial form, personal training: location type now also has **At Academy**.
+- Branches: Directions buttons open the exact Google Maps links you gave; each branch also accepts an exact map embed in the Owner Studio.
 
 ## Speed
 | | Original | Now |

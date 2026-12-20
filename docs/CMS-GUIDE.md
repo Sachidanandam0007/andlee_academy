@@ -30,6 +30,12 @@ Use the **↑ ↓** buttons to change the order, **✕** to delete, and **+ Add*
 - MP4 from any phone. Short clips (15–30 seconds, under 30 MB) play fastest for visitors. The maximum is 95 MB.
 - Up to 5 reels.
 
+## Branch locations
+In **Branches**, each branch has:
+- **Google Maps link:** in Google Maps open the branch ▸ **Share** ▸ **Copy link**, then paste it. The **Directions** button opens this exact place.
+- **Google Maps embed link (optional):** Google Maps ▸ **Share** ▸ **Embed a map** ▸ copy only the address inside `src="…"`
+  (it starts with `https://www.google.com/maps/embed?pb=`). The small map on the website then shows the exact pin.
+
 ## Mistakes are easy to undo
 **More ▸ Version history** lists every publish. **Restore** loads an older version; press **Publish** to make it live again.
 

@@ -1,8 +1,28 @@
 # Go live on Cloudflare (free plan, no Git needed)
 
-About 45 minutes, once. You need a Cloudflare account with the academy's domain added to it
-(Cloudflare ▸ Add a site ▸ follow the steps to change the domain's nameservers), and a computer with
-Node.js 20+ and Python 3.
+## Whose account? Everything belongs to the academy owner
+Create every account below **signed in with the owner's Google account (the academy Gmail)**, not the developer's.
+The academy then owns the website, the domain, the content and the logins. The developer is only *invited* to help,
+and can be removed at any time.
+
+| Account | Create it as | Then invite the developer as |
+|---|---|---|
+| Domain name (e.g. at Cloudflare Registrar, GoDaddy, Hostinger) | Owner's Gmail | Not needed (move the domain to Cloudflare in step 0) |
+| **Cloudflare** (hosting, database, storage, Zero Trust) | Sign up at dash.cloudflare.com with the owner's Gmail; turn on 2-factor | Cloudflare ▸ Manage Account ▸ **Members ▸ Invite** ▸ developer's email ▸ role **Administrator** |
+| **Google Cloud** (only for the "Sign in with Google" button, step 5) | console.cloud.google.com signed in as the owner's Gmail | Optional: IAM ▸ Grant access ▸ developer ▸ Editor |
+| Code backup (private GitHub / GitLab, or Google Drive) | Owner's Gmail | Invite the developer as a collaborator |
+| Google Search Console, Business Profile | Owner's Gmail | Add the developer as a user |
+
+Who can open the Owner Studio is a separate list (`OWNER_EMAILS` + the Access policy). It currently has the academy Gmail
+and the developer's Gmail; remove the developer's address there when the work is handed over.
+
+The developer runs `npx wrangler login` and picks **the owner's Cloudflare account** (visible after accepting the invite).
+
+## 0. Domain on Cloudflare
+In the owner's Cloudflare account: **Add a site** ▸ the academy domain ▸ Free plan ▸ change the domain's nameservers at the
+registrar to the two Cloudflare gives you (the registrar's DNS page). It usually becomes active within an hour.
+
+About 45 minutes, once, on a computer with Node.js 20+ and Python 3.
 
 Everything below is on Cloudflare's **free** plan:
 | Part | What it does | Free allowance |
@@ -17,7 +37,7 @@ Everything below is on Cloudflare's **free** plan:
 ```bash
 cd anndlee-website            # the unzipped folder
 npm install
-npx wrangler login            # opens the browser: allow access to your Cloudflare account
+npx wrangler login            # opens the browser: choose the OWNER's Cloudflare account and allow access
 ```
 
 ## 2. Create the database and the media storage
@@ -47,7 +67,7 @@ Then redirect www to the main domain: **Rules ▸ Redirect Rules ▸ Create rule
 ## 5. Put the Google sign-in gate in front of /admin (Cloudflare Access)
 1. Cloudflare ▸ **Zero Trust** (first time: choose a team name, e.g. `anndlee`, and the **Free** plan; no card is charged).
 2. **Settings ▸ Authentication ▸ Login methods ▸ Add new ▸ Google.** Follow the on-screen guide: it walks you through creating a
-   Google OAuth client at console.cloud.google.com (about 10 minutes). Also keep **One-time PIN** on as a backup (a code by email).
+   Google OAuth client at console.cloud.google.com **while signed in as the owner's Gmail** (about 10 minutes). Also keep **One-time PIN** on as a backup (a code by email).
 3. **Access ▸ Applications ▸ Add an application ▸ Self-hosted.**
    - Name: `Anndlee Owner Studio` · Session duration: `24 hours`
    - Application domain: `yourdomain.in`, path `admin` **and** add a second line: `yourdomain.in`, path `admin/*`

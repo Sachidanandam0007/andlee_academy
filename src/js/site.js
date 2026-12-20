@@ -255,7 +255,7 @@
   /* ---------------- 3. Static Content Definitions & All-Media DEFAULTS ---------------- */
   var ACHIEVEMENT_COUNTERS = (Array.isArray(CONTENT.achievements) && CONTENT.achievements.length) ? CONTENT.achievements : [
     { val: 'World Taekwondo', txt: 'World Taekwondo Champions developed through Anndlee Block Belt Academy.' },
-    { val: '3 Bronze', txt: 'Three bronze medalists at the World Hanmadang Taekwondo Championships.' },
+    { val: '3 International Bronze', txt: 'Three international bronze medalists at the World Hanmadang Taekwondo Championships, South Korea.' },
     { val: '20+', txt: 'International Kickboxing Medalists representing Coimbatore & India abroad.' },
     { val: '60+', txt: 'National Kickboxing Medalists across sub-junior, junior & senior categories.' },
     { val: '50+', txt: 'National Taekwondo Medalists achieving podium finishes across India.' },
@@ -317,7 +317,7 @@
     updatedAt: 0,
     logos: {
       main: 'assets/photos/anndlee-block-belt-logo.png',
-      kb: 'assets/photos/anndlee-kickboxing-logo.jpg',
+      kb: 'assets/photos/anndlee-kickboxing-logo-new.png',
       mainVaultKey: '',
       kbVaultKey: ''
     },
@@ -329,7 +329,7 @@
       wingBadge: 'AnndLee Kick-Boxing Wing · Affiliated Under Master Anndlee',
       headline: 'TRAIN HARD. FIGHT SMART. TRANSFORM LIVES.',
       sub: 'Six martial arts and sports disciplines. One academy. One training community.',
-      ageLine: 'Training for ages 4+ — children, teenagers, adults and seniors; boys, girls, women and men.',
+      ageLine: 'Training for ages 4+ — children, teenagers, adults and seniors, including boys, girls, women and men.',
       ctaText: 'BOOK YOUR FREE TRIAL →',
       ratingValue: '4.8', reviewCount: '190+', reviewsUrl: REVIEWS_DEFAULT_URL,
       cards: [
@@ -345,7 +345,7 @@
         intro: 'A dynamic combat sport combining crisp punches, powerful kicks, fitness and practical fighting skills.',
         training: 'Focus mitts, heavy bag intervals, defensive slips/blocks, kick-punch combinations and supervised sparring.',
         benefits: 'Explosive cardio fitness, weight management, sharpened reflexes, confidence and ring readiness.',
-        events: 'CDAKA, TNSKA, WAKO India & ISKA India district, state, national and international championships.'
+        events: 'CDAKA, ISKA India & ISKA TN district, state, national and international championships.'
       },
       {
         id: 'taekwondo', num: '02', title: 'TAEKWONDO', subtitle: 'Dynamic Kicks · Discipline',
@@ -448,14 +448,14 @@
       { icon: '01', label: '01 · LEADERSHIP', heading: 'EXPERIENCED LEADERSHIP', desc: '15+ years of World Champion mentorship under Master Anndlee Anand Kumar (3rd Dan Black Belt).', img: 'assets/photos/master-anndlee.webp', vaultKey: '' },
       { icon: '02', label: '02 · SIX ARTS', heading: 'SIX DISCIPLINES', desc: 'Kickboxing, Taekwondo, Kung Fu, Boxing, Gymnastics & SILAMBAM under one unified fee.', img: 'assets/photos/anndlee-iska-championship-team.webp', vaultKey: '' },
       { icon: '03', label: '03 · SYLLABUS', heading: 'STRUCTURED TRAINING', desc: 'Progressive 5-level syllabus from complete beginners at age 4+ to black belt readiness.', img: 'assets/photos/hero-belt-grading.webp', vaultKey: '' },
-      { icon: '04', label: '04 · PODIUMS', heading: 'CHAMPIONSHIP EXPOSURE', desc: 'Clear path to CDAKA, TNSKA, WAKO India, ISKA India, CODISTA & TNTA tournaments.', img: 'assets/photos/anndlee-taekwondo-championship.webp', vaultKey: '' },
+      { icon: '04', label: '04 · PODIUMS', heading: 'CHAMPIONSHIP EXPOSURE', desc: 'Clear path to CDAKA, ISKA India, ISKA TN, CODISTA & TNTA tournaments.', img: 'assets/photos/anndlee-taekwondo-championship.webp', vaultKey: '' },
       { icon: '05', label: '05 · ALL AGES', heading: 'TRAINING FOR EVERYONE', desc: 'Welcoming kids, teens, adults, seniors, women and specialized coaching for dancers & athletes.', img: 'assets/photos/hero-kid-kick.webp', vaultKey: '' },
       { icon: '06', label: '06 · FOUR CENTRES', heading: 'MULTIPLE BRANCHES', desc: 'Train at NGGO Colony HQ, Narasimhanaickenpalayam, Koundampalayam & Sathyamangalam.', img: 'assets/photos/anndlee-team-india-gate.webp', vaultKey: '' },
       { icon: '07', label: '07 · EQUIPMENT', heading: 'ACADEMY EXPERIENCE', desc: 'Combat ring, tatami safety mats, heavy punching bags, gymnastics equipment & crash mats.', img: 'assets/photos/gallery-codista-hall.webp', vaultKey: '' }
     ],
     strengthCards: [
       { title: '4.8 RATING', desc: 'Trusted by 190+ Google reviews across Coimbatore & nearby centres.', linkText: 'Read Google Reviews ↗', url: REVIEWS_DEFAULT_URL },
-      { title: 'OFFICIAL AFFILIATIONS', desc: 'CDAKA · TNSKA · WAKO India · ISKA India · CODISTA · TNTA.', linkText: 'About Academy ↗', url: '#gate' },
+      { title: 'OFFICIAL AFFILIATIONS', desc: 'CDAKA · ISKA India · ISKA TN · CODISTA · TNTA.', linkText: 'About Academy ↗', url: '#gate' },
       { title: 'WORLD CHAMPION LEADERSHIP', desc: 'Founded & coached directly by Master Anndlee Anand Kumar (3rd Dan).', linkText: 'Meet The Team ↗', url: '#leadership' },
       { title: 'SAFE FOR WOMEN & KIDS', desc: 'Supervised age groups, safety mats and confidence-building self-defence.', linkText: 'Book Free Trial ↗', url: '#eternity' },
       { title: 'AGES 4+', desc: 'Programs welcoming children, teens, adults and seniors at every level.', linkText: 'See 6 Sports ↗', url: '#lessons' }
@@ -477,14 +477,14 @@
     reviews: [
       { stars: '★★★★★', text: 'Parents across NGGO Colony, Thudiyalur & Koundampalayam highlight visible growth in children’s discipline, concentration, stamina and practical self-defence.', author: 'Parent Community Highlight', meta: 'Coimbatore Centres' },
       { stars: '★★★★★', text: 'Valued for offering six martial arts and sports disciplines under one unified fee structure with proper combat ring, tatami safety mats and attentive black belt coaches.', author: 'Training Standards Highlight', meta: 'Ages 4+ & Adults' },
-      { stars: '★★★★★', text: 'Recognised affiliations with CDAKA, TNSKA, WAKO India, ISKA India, CODISTA and TNTA support dedicated students through district, state and national championships.', author: 'Competitive Track Highlight', meta: '4.8 ★ Verified Rating' }
+      { stars: '★★★★★', text: 'Recognised affiliations with CDAKA, ISKA India, ISKA TN, CODISTA and TNTA support dedicated students through district, state and national championships.', author: 'Competitive Track Highlight', meta: '4.8 ★ Verified Rating' }
     ],
     faqs: [
       { q: 'Where are the academy branches located?', a: 'Our NGGO Colony Main Headquarters is at IV/320, Main Road, near NGGO Colony Four Corner, Ashokapuram, Thudiyalur, Coimbatore – 641022. Additional branches operate in Narasimhanaickenpalayam (641031), Koundampalayam (641030) and Sathyamangalam (638401, partnered with Green Turf Academy).' },
       { q: 'What 6 sports and martial arts are taught?', a: 'We teach Kickboxing, Taekwondo, Kung Fu, Boxing, Gymnastics and SILAMBAM - தமிழ் சிலம்பம் under Master Anndlee Anand Kumar, alongside practical self-defence and fitness.' },
       { q: 'Do I have to pay a separate fee for each martial art?', a: 'No. The academy follows one unified fee structure across all six training disciplines. Students can focus on one discipline or explore multiple programmes under the same membership fee, subject to schedule availability.' },
       { q: 'Can I choose only one or two martial arts?', a: 'Yes. Attending all six sports is not compulsory — you can specialize in one discipline, combine two, or pair martial arts with fitness based on your goals.' },
-      { q: 'Is Anndlee Block Belt Academy officially affiliated?', a: 'Yes. Stated official affiliations include CDAKA, TNSKA, WAKO India, ISKA India, CODISTA and Tamil Nadu Taekwondo Association (TNTA).' },
+      { q: 'Is Anndlee Block Belt Academy officially affiliated?', a: 'Yes. Official affiliations include CDAKA, ISKA India, ISKA TN, CODISTA and Tamil Nadu Taekwondo Association (TNTA).' },
       { q: 'What are the benefits for school and college students?', a: 'Training in affiliated programmes supports participation in properly sanctioned competitions and earns recognised certificates and achievements that can be helpful for school and college sports records.' },
       { q: 'How do I book my free trial or doorstep personal training?', a: 'Click BOOK YOUR FREE TRIAL anywhere on this website, choose Academy Training or Personal Training at Your Location, and submit straight to WhatsApp (+91 95002 08272).' }
     ]
@@ -707,7 +707,7 @@
     grid.innerHTML = list.map(function(p){
       var act = p.id === activeProgrammeId ? ' is-active' : '';
       var tamilHtml = p.tamil ? '<p class="prog-tamil-sub">' + esc(p.tamil) + '</p>' : '';
-      var kbMark = p.isKB ? '<img class="prog-kb-mark" data-cms-kb-logo src="' + esc(safeUrl(state.logos ? state.logos.kb : 'assets/photos/anndlee-kickboxing-logo.jpg', true)) + '" alt="Kickboxing Wing">' : '';
+      var kbMark = p.isKB ? '<img class="prog-kb-mark" data-cms-kb-logo src="' + esc(safeUrl(state.logos ? state.logos.kb : 'assets/photos/anndlee-kickboxing-logo-new.png', true)) + '" alt="Kickboxing Wing">' : '';
       return '<article class="prog-card' + act + '" data-select-prog="' + esc(p.id) + '" tabindex="0" role="button">' +
         '<div class="prog-card-media">' +
         '<span class="prog-num-tag">' + esc(p.num) + ' · ' + esc(p.subtitle) + '</span>' + kbMark +
