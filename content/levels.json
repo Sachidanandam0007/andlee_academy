@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "lvl": "LEVEL 01 – BEGINNER",
+      "desc": "Introduction to basic discipline, conditioning, warm-up routines and foundational stances without pressure."
+    },
+    {
+      "lvl": "LEVEL 02 – FOUNDATION",
+      "desc": "Mastery of clean punches, blocks, balanced kicking mechanics, coordination and core flexibility."
+    },
+    {
+      "lvl": "LEVEL 03 – INTERMEDIATE",
+      "desc": "Multi-strike combinations, pad-work rhythm, structured belt grading tests and guided partner drills."
+    },
+    {
+      "lvl": "LEVEL 04 – ADVANCED",
+      "desc": "Tactical sparring fluency, weapon/staff skills, high-output stamina and referee competition rules."
+    },
+    {
+      "lvl": "LEVEL 05 – BLACK BELT / CHAMPIONSHIP",
+      "desc": "Leadership coaching under Master Anndlee, national/international tournament preparation and black belt excellence."
+    }
+  ]
+}

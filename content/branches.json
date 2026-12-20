@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "nggo",
+      "badge": "Ashokapuram (NGGO Colony) · Main Headquarters",
+      "name": "Ashokapuram (NGGO Colony) Branch",
+      "address": "Anndlee Kick boxing Academy — Located at IV/320, Main Road, NGGO Colony, Ashokapuram, Thudiyalur, Coimbatore, Tamil Nadu – 641022",
+      "phone": "+91 95002 08272",
+      "progs": "Kickboxing, Taekwondo, Kung Fu, Boxing, Gymnastics & SILAMBAM - தமிழ் சிலம்பம்",
+      "map_query": "Anndlee Kick boxing Academy IV/320 Main Road NGGO Colony Ashokapuram Coimbatore 641022"
+    },
+    {
+      "id": "nsn",
+      "badge": "Narasimhanaickenpalayam Branch",
+      "name": "Narasimhanaickenpalayam Branch",
+      "address": "Anndlee Block Belt Academy — Located in Samy Complex on Mettupalayam Main Road (above State Bank of India), Narasimhanaickenpalayam, Coimbatore, Tamil Nadu – 641031",
+      "phone": "+91 95002 08272",
+      "progs": "Kickboxing, Taekwondo, Kung Fu, Boxing, Gymnastics & Silambam",
+      "map_query": "Anndlee Block Belt Academy Samy Complex Mettupalayam Main Road Narasimhanaickenpalayam Coimbatore 641031"
+    },
+    {
+      "id": "kavundam",
+      "badge": "Kavundampalayam Branch",
+      "name": "Kavundampalayam Branch",
+      "address": "AnndLee Kick boxing Academy — Located on the 2nd Floor, 5/11, Union Road (near City Bakery), Kavundampalayam, Coimbatore, Tamil Nadu – 641030",
+      "phone": "+91 95002 08272",
+      "progs": "Kickboxing, Boxing, Taekwondo, Kung Fu, Gymnastics & Practical Self-Defence",
+      "map_query": "AnndLee Kick boxing Academy Union Road Kavundampalayam Coimbatore 641030"
+    },
+    {
+      "id": "sathy",
+      "badge": "Partnered with Green Turf Academy",
+      "name": "Sathyamangalam Branch",
+      "address": "Anndlee Block Belt Academy — Tippu Sultan Road, Opposite PK Mobiles, Northpet (Partnered with Green Turf Academy), Sathyamangalam, Tamil Nadu – 638401",
+      "phone": "+91 95002 08272",
+      "progs": "Multi-Discipline Martial Arts, Kickboxing, Taekwondo & Youth Conditioning",
+      "map_query": "Green Turf Academy Tippu Sultan Road Sathyamangalam 638401"
+    }
+  ]
+}

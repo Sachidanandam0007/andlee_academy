@@ -1,0 +1,22 @@
+{
+  "name": "anndlee-site",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Anndlee Block Belt Academy website (Cloudflare Pages + /admin CMS)",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "verify": "python3 tools/verify.py dist",
+    "check": "node --test tests/*.test.mjs && node tools/build.mjs && python3 tools/verify.py dist",
+    "preview": "node tools/serve.mjs 8788",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@sveltia/cms": "^5.14.0",
+    "sharp": "^0.35.6"
+  },
+  "license": "UNLICENSED"
+}

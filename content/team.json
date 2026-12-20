@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "name": "MASTER ANNDLEE ANAND KUMAR",
+      "role": "Founder | General Secretary | Head Coach | 3RD DAN BLACK BELT",
+      "isMaster": true,
+      "avatar": "/assets/photos/master-anndlee.webp",
+      "creds": [
+        "World Taekwondo Champion; International Kung Fu Medalist; National Kickboxing Medalist.",
+        "Over 15 years’ coaching & martial arts experience across Tamil Nadu.",
+        "Trained 8,000+ students under Coimbatore’s unified six-discipline academy system."
+      ]
+    },
+    {
+      "name": "ABISHEK B.",
+      "role": "Senior Coach | 1ST DAN BLACK BELT",
+      "isMaster": false,
+      "avatar": "/assets/photos/black-belts-dan.webp",
+      "creds": [
+        "Three-time WAKO India National Kickboxing Champion.",
+        "ISKA International Kickboxing Bronze Medalist; two-time WAKO India International Kickboxing Silver Medalist.",
+        "Certified international kickboxing coaching-camp participant (three times)."
+      ]
+    },
+    {
+      "name": "SINGATAMIZHAN",
+      "role": "Coach | 1ST DAN BLACK BELT",
+      "isMaster": false,
+      "avatar": "/assets/photos/gallery-taekwondo-dan1.webp",
+      "creds": [
+        "Two-time WAKO Kickboxing National Champion; ISKA Kickboxing National Champion.",
+        "Completed two international kickboxing coaching camps."
+      ]
+    },
+    {
+      "name": "DIVIN V.",
+      "role": "Coach | 1ST DAN Black Belts in Kung Fu, Taekwondo & Karate",
+      "isMaster": false,
+      "avatar": "/assets/photos/anndlee-taekwondo-championship.webp",
+      "creds": [
+        "Two-time WAKO India National Champion; ISKA India National Kickboxing Champion.",
+        "1ST DAN Black Belts in Kung Fu, Taekwondo and Karate.",
+        "International coaching-camp certifications."
+      ]
+    },
+    {
+      "name": "LAKSHAN M",
+      "role": "Coach | International Kickboxing Medalist & 2x National Champion",
+      "isMaster": false,
+      "avatar": "/assets/photos/anndlee-iska-championship-team.webp",
+      "creds": [
+        "International Kickboxing Medalist.",
+        "Three-time State / National Gold Medalist; two-time National Champion.",
+        "Certified participant in a National Kickboxing Coaching Camp."
+      ]
+    }
+  ]
+}

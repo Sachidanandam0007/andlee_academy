@@ -1,0 +1,82 @@
+{
+  "items": [
+    {
+      "id": "kickboxing",
+      "num": "01",
+      "title": "KICKBOXING",
+      "subtitle": "Striking · Ring Conditioning",
+      "tamil": "",
+      "img": "/assets/photos/anndlee-iska-championship-team.webp",
+      "isKB": true,
+      "intro": "A dynamic combat sport combining crisp punches, powerful kicks, fitness and practical fighting skills.",
+      "training": "Focus mitts, heavy bag intervals, defensive slips/blocks, kick-punch combinations and supervised sparring.",
+      "benefits": "Explosive cardio fitness, weight management, sharpened reflexes, confidence and ring readiness.",
+      "events": "CDAKA, TNSKA, WAKO India & ISKA India district, state, national and international championships."
+    },
+    {
+      "id": "taekwondo",
+      "num": "02",
+      "title": "TAEKWONDO",
+      "subtitle": "Dynamic Kicks · Discipline",
+      "tamil": "",
+      "img": "/assets/photos/anndlee-taekwondo-championship.webp",
+      "isKB": false,
+      "intro": "A Korean martial art focused on dynamic high kicks, technical skills, discipline and respectful focus.",
+      "training": "Paddle and target kicking, poomsae forms, kyorgi sparring footwork, agility ladders and Hanmadang skills.",
+      "benefits": "Flexibility, posture balance, mental focus, structured belt progression and sports certificates.",
+      "events": "Tamil Nadu Taekwondo Association (TNTA), state, national & World Hanmadang Championships."
+    },
+    {
+      "id": "kungfu",
+      "num": "03",
+      "title": "KUNG FU",
+      "subtitle": "Traditional Forms · Self-Defence",
+      "tamil": "",
+      "img": "/assets/photos/master-anndlee.webp",
+      "isKB": false,
+      "intro": "A traditional Chinese martial art uniting rooted power, techniques, classical forms and self-defence.",
+      "training": "Foundational forms, hand-eye trapping drills, low-stance conditioning and practical defence scenarios.",
+      "benefits": "Core stability, calm awareness, full-body coordination and lifelong discipline for ages 4+.",
+      "events": "Invitational traditional martial arts demonstrations, forms competitions and belt gradings."
+    },
+    {
+      "id": "boxing",
+      "num": "04",
+      "title": "BOXING",
+      "subtitle": "Footwork · Guard & Power",
+      "tamil": "",
+      "img": "/assets/photos/anndlee-team-india-gate.webp",
+      "isKB": false,
+      "intro": "Develop clean punching techniques, defensive head movement, sharp footwork and athletic fitness.",
+      "training": "Shadowboxing, double-end & heavy bag rounds, defensive parries and supervised technical ring craft.",
+      "benefits": "Upper-body stamina, timing, composure under pressure and elite aerobic endurance.",
+      "events": "District, state and national amateur boxing & combat sports tournaments."
+    },
+    {
+      "id": "gymnastics",
+      "num": "05",
+      "title": "GYMNASTICS",
+      "subtitle": "Control · Flexibility · Balance",
+      "tamil": "",
+      "img": "/assets/photos/hero-kid-kick.webp",
+      "isKB": false,
+      "intro": "Build physical control through movement, flexibility, strength and balance — including coaching tailored for dancers & athletes.",
+      "training": "Splits, backbends, handstands, cartwheels, round-offs and crash-mat tumbling progressions.",
+      "benefits": "Injury prevention, effortless agility, dance & sports performance boost and body awareness from age 4+.",
+      "events": "Inter-academy gymnastic showcases and multi-sport agility assessments."
+    },
+    {
+      "id": "silambam",
+      "num": "06",
+      "title": "SILAMBAM - தமிழ் சிலம்பம்",
+      "subtitle": "Tamil Staff Art",
+      "tamil": "தமிழ் மண்ணின் போர்க்கலை; அனைவருக்குமான தற்காப்புக் கலை.",
+      "img": "/assets/photos/hero-belt-grading.webp",
+      "isKB": false,
+      "intro": "A traditional Tamil martial art based on flowing bamboo staff techniques, coordinated footwork and weapon defence.",
+      "training": "Kambu (bamboo staff) rotations, defensive blocks, footwork patterns and paired staff exchanges.",
+      "benefits": "Wrist speed, ambidextrous coordination, cultural pride and full-arm conditioning.",
+      "events": "National & International Silambam Championships, CODISTA and cultural showcases."
+    }
+  ]
+}

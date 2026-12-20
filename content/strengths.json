@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "title": "4.8 RATING",
+      "desc": "Trusted by 190+ Google reviews across Coimbatore & nearby centres.",
+      "linkText": "Read Google Reviews ↗",
+      "url": "https://www.google.com/maps/search/?api=1&query=Anndlee+Block+Belt+Academy+NGGO+Colony+Coimbatore"
+    },
+    {
+      "title": "OFFICIAL AFFILIATIONS",
+      "desc": "CDAKA · TNSKA · WAKO India · ISKA India · CODISTA · TNTA.",
+      "linkText": "About Academy ↗",
+      "url": "#gate"
+    },
+    {
+      "title": "WORLD CHAMPION LEADERSHIP",
+      "desc": "Founded & coached directly by Master Anndlee Anand Kumar (3rd Dan).",
+      "linkText": "Meet The Team ↗",
+      "url": "#leadership"
+    },
+    {
+      "title": "SAFE FOR WOMEN & KIDS",
+      "desc": "Supervised age groups, safety mats and confidence-building self-defence.",
+      "linkText": "Book Free Trial ↗",
+      "url": "#eternity"
+    },
+    {
+      "title": "AGES 4+",
+      "desc": "Programs welcoming children, teens, adults and seniors at every level.",
+      "linkText": "See 6 Sports ↗",
+      "url": "#lessons"
+    }
+  ]
+}

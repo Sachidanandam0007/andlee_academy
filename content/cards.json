@@ -1,0 +1,29 @@
+{
+  "items": [
+    {
+      "title": "Championships",
+      "sub": "World, National & State Podiums",
+      "img": "/assets/photos/anndlee-iska-championship-team.webp"
+    },
+    {
+      "title": "Kickboxing Wing",
+      "sub": "Ring IQ · Heavy Bags · Pads",
+      "img": "/assets/photos/anndlee-team-india-gate.webp"
+    },
+    {
+      "title": "Ages 4+ Foundations",
+      "sub": "Confidence, Focus & Flexibility",
+      "img": "/assets/photos/hero-kid-kick.webp"
+    },
+    {
+      "title": "Belt Grading Ceremonies",
+      "sub": "Recognised Quarterly Milestones",
+      "img": "/assets/photos/hero-belt-grading.webp"
+    },
+    {
+      "title": "Gymnastics & Agilities",
+      "sub": "Flow for Dancers & Athletes",
+      "img": "/assets/photos/anndlee-taekwondo-championship.webp"
+    }
+  ]
+}
