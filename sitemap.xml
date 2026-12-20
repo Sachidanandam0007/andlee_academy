@@ -1,15 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://anddlee.netlify.app/</loc>
     <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://anddlee.netlify.app/llms.txt</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <image:image><image:loc>https://anddlee.netlify.app/assets/photos/hero-kid-kick.webp</image:loc></image:image>
+    <image:image><image:loc>https://anddlee.netlify.app/assets/photos/master-anndlee.webp</image:loc></image:image>
+    <image:image><image:loc>https://anddlee.netlify.app/assets/photos/hero-belt-grading.webp</image:loc></image:image>
+    <image:image><image:loc>https://anddlee.netlify.app/assets/photos/anndlee-iska-championship-team.webp</image:loc></image:image>
+    <image:image><image:loc>https://anddlee.netlify.app/assets/photos/anndlee-taekwondo-championship.webp</image:loc></image:image>
+    <image:image><image:loc>https://anddlee.netlify.app/assets/photos/anndlee-team-india-gate.webp</image:loc></image:image>
+    <image:image><image:loc>https://anddlee.netlify.app/assets/photos/black-belts-dan.webp</image:loc></image:image>
+    <image:image><image:loc>https://anddlee.netlify.app/assets/photos/master-anndlee-kids-training.webp</image:loc></image:image>
+    <image:image><image:loc>https://anddlee.netlify.app/assets/photos/gallery-grading-trophies.webp</image:loc></image:image>
+    <image:image><image:loc>https://anddlee.netlify.app/assets/photos/gallery-kickboxing-victory.webp</image:loc></image:image>
+    <image:image><image:loc>https://anddlee.netlify.app/assets/photos/gallery-codista-hall.webp</image:loc></image:image>
+    <image:image><image:loc>https://anddlee.netlify.app/assets/photos/master-anndlee-family-medals.webp</image:loc></image:image>
+    <image:image><image:loc>https://anddlee.netlify.app/assets/photos/gallery-certificate-ceremony.webp</image:loc></image:image>
   </url>
 </urlset>
